@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+<header>
+  <h1>Mi panel de actividades</h1>
+</header>
+
+<main>
+  <section>
+    <h2>Tareas de hoy</h2>
+    <ul>
+
+      <li>Entregar la tarea  <span class="badge-prioridad">alta</span></li>
+      <li>Ir a la universidad <span class="badge-prioridad">media</span></li>
+        <li>Hacer la compra <span class="badge-prioridad">baja</span></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Nueva tarea</h2>
+    <form>
+      <label for="titulo">Título de la tarea</label>
+      <input type="text" id="titulo" required maxlength="80">
+
+      <label for="descripcion">Descripción</label>
+      <textarea id="descripcion"></textarea>
+
+      <label for="prioridad">Prioridad</label>
+      <select id="prioridad">
+        <option>Baja</option>
+        <option>Media</option>
+        <option>Alta</option>
+      </select>
+
+      <button>Crear tarea</button>
+    </form>
+  </section>
+</main>
+
+
+    
+</body>
+</html>
