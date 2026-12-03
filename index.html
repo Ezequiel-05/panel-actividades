@@ -3,38 +3,48 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Panel de Actividades</title>
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-<!-- Modulo 0 -->
-    <h1>Mis tareas de hoy</h1>
+<header>
+  <h1>Mi panel de actividades</h1>
+</header>
 
-<script>
-    console.log("Hola, Sadiel!");
-</script>
+<main>
+  <section>
+    <h2>Tareas de hoy</h2>
+    <ul>
 
-<!-- Modulo 1 -->
- 
-<br>
-<br>
+      <li>Entregar la tarea  <span class="badge-prioridad">alta</span></li>
+      <li>Ir a la universidad <span class="badge-prioridad">media</span></li>
+        <li>Hacer la compra <span class="badge-prioridad">baja</span></li>
+    </ul>
+  </section>
 
-<form>
-  <label for="titulo">Título de la tarea</label>
+  <section>
+    <h2>Nueva tarea</h2>
+    <form>
+      <label for="titulo">Título de la tarea</label>
+      <input type="text" id="titulo" required maxlength="80">
 
-  <input type="text" id="titulo" required maxlength="80">
-  <label for="descripcion">Descripción</label>
-  <textarea id="descripcion"></textarea>
-  <label for="prioridad">Prioridad</label>
-  <select id="Prioridad">
+      <label for="descripcion">Descripción</label>
+      <textarea id="descripcion"></textarea>
 
-    <option>Baja</option>
-    <option>Media</option>
-    <option>Alta</option>
-  </select>
-  <button>Crear tarea</button>
-</form>
+      <label for="prioridad">Prioridad</label>
+      <select id="prioridad">
+        <option>Baja</option>
+        <option>Media</option>
+        <option>Alta</option>
+      </select>
 
+      <button>Crear tarea</button>
+    </form>
+  </section>
+</main>
+
+
+ <script src="js/app.js"></script>    
 </body>
 </html>
-
