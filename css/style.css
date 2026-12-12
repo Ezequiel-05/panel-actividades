@@ -84,4 +84,6 @@ button:focus {
   body {
     padding: 3rem;
   }
+.hecha 
+{ text-decoration: line-through; }
 }
