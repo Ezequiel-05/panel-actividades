@@ -1,8 +1,4 @@
-const tareas = [
-  { titulo: "Entregar la tarea", prioridad: "alta", estado: "completada" },
-  { titulo: "Ir a la universidad", prioridad: "media", estado: "pendiente" },
-  { titulo: "Hacer la compra", prioridad: "baja", estado: "pendiente" },
-];
+let tareas = [];
 
 const lista = document.querySelector("#lista-tareas");
 
@@ -79,4 +75,18 @@ lista.addEventListener("click", (e) => {
   }
 });
 
-renderTareas();
+// Cargar al arrancar
+async function cargarTareas() {
+  try {
+    const respuesta = await fetch("datos/actividades.json");
+    if (!respuesta.ok) {
+      throw new Error("No se pudo cargar");
+    }
+    tareas = await respuesta.json();
+    renderTareas();
+  } catch (error) {
+    aviso.textContent = "No se pudieron cargar las tareas. Intenta recargar.";
+  }
+}
+
+cargarTareas();

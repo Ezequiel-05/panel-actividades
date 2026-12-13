@@ -1,0 +1,6 @@
+[
+  { "titulo": "Ir a la universidad", "prioridad": "alta", "estado": "pendiente" },
+  { "titulo": "Hacer ejercicio", "prioridad": "media", "estado": "pendiente" },
+  { "titulo": "Comprar comida", "prioridad": "baja", "estado": "pendiente" }
+
+]
